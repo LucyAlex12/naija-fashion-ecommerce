@@ -9,7 +9,7 @@
 <body>
   <div class="motion-bg"></div>
   <header class="site-header">
-    <a class="brand" href="index.html">Aso Luxe</a>
+    <a class="brand" href="index.html">Aso <span>Luxe</span></a>
     <nav><a href="shop.html">Shop</a><a href="deals.html">Deals</a><a href="about.html">About</a><a class="cart-link" href="cart.html">Cart <span id="cartCount">0</span></a></nav>
   </header>
   <main>
@@ -22,8 +22,17 @@
         <button class="filter" data-filter="occasion">Occasion</button>
         <button class="filter" data-filter="casual">Casual</button>
       </div>
+      <div class="shop-tools">
+        <input id="searchInput" type="search" placeholder="Search Ankara, aso oke, workwear...">
+        <select id="sortSelect" aria-label="Sort products">
+          <option value="default">Featured sort</option>
+          <option value="low">Price: low to high</option>
+          <option value="high">Price: high to low</option>
+          <option value="occasion">Occasion first</option>
+        </select>
+      </div>
     </section>
-    <section class="ad-strip"><span>Ad</span><strong>Free Lagos delivery on orders above NGN 120,000</strong><a href="cart.html">See cart</a></section>
+    <section class="ad-strip"><span>Ad</span><strong>Free Lagos delivery on orders above NGN 120,000 - code LAGOSDROP</strong><a href="cart.html">See cart</a></section>
     <section class="section"><div class="product-grid" data-products="all"></div></section>
   </main>
   <footer><p>Aso Luxe by LucyAlex12</p><a href="index.html">Back home</a></footer>
