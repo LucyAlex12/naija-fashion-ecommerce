@@ -13,6 +13,6 @@ A polished multi-page ecommerce concept for Nigerian fashion clothing.
 ## Features
 
 - Premium dark/gold design inspired by Lucy's portfolio direction
-- Local African fashion SVG assets, so the storefront visuals do not break if external image providers fail
+- Real human Black/African fashion photography from verified Pexels image URLs
 - Product cards, search, sorting, quick view, wishlist, ad banners, campaign cards, and local cart count
 - Responsive layouts for mobile and desktop
