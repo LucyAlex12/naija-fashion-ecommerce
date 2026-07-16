@@ -1,4 +1,4 @@
-# Aso Luxe - Nigerian Fashion Ecommerce
+# Aso Luxe 
 
 A polished multi-page ecommerce concept for Nigerian fashion clothing.
 
