@@ -22,17 +22,17 @@
   <main>
     <section class="hero fashion-hero">
       <div class="hero-copy">
-        <p class="eyebrow">Lagos style house</p>
-        <h1>Luxury Nigerian fashion for people who enter rooms properly.</h1>
-        <p>Editorial ready-to-wear inspired by Ankara, adire, aso oke, asoebi culture, Lagos workwear, and modern African glamour.</p>
+        <p class="eyebrow">Lagos luxury fashion house</p>
+        <h1>Premium Nigerian fashion, styled for every entrance.</h1>
+        <p>Shop curated Ankara, adire, aso oke, asoebi occasionwear, polished workwear, and soft-life staples with quick view, wishlist, live cart, promo codes, and Nigerian delivery built in.</p>
         <div class="actions">
           <a class="btn primary" href="shop.html">Shop collection</a>
-          <a class="btn" href="deals.html">View campaigns</a>
+          <a class="btn" href="#featured">Explore bestsellers</a>
         </div>
         <div class="stat-row">
           <div class="stat"><strong>8</strong><span>Curated pieces</span></div>
-          <div class="stat"><strong>4</strong><span>Style routes</span></div>
-          <div class="stat"><strong>NGN</strong><span>Local pricing</span></div>
+          <div class="stat"><strong>4.7+</strong><span>Average rating</span></div>
+          <div class="stat"><strong>12</strong><span>Delivery zones</span></div>
         </div>
       </div>
       <div class="hero-media">
@@ -56,18 +56,40 @@
       <span>Ankara intelligence</span><span>Adire mood</span><span>Aso oke structure</span><span>Lagos luxury</span><span>Owambe-ready</span><span>Soft-life tailoring</span>
     </section>
 
-    <section class="ad-strip">
-      <span>Sponsored drop</span>
-      <strong>Detty December capsule now live - use code ASOLUXE18</strong>
-      <a href="deals.html">Explore the edit</a>
+    <section class="commerce-bar" aria-label="Store benefits">
+      <article><span>01</span><strong>Quick view shopping</strong><p>Preview sizes, colors, stock, reviews, and add pieces without leaving the page.</p></article>
+      <article><span>02</span><strong>Wishlist-ready</strong><p>Save favourites locally and return to your edit whenever the styling mood hits.</p></article>
+      <article><span>03</span><strong>Nigerian checkout logic</strong><p>Cart totals include promo codes, delivery states, and local NGN pricing.</p></article>
     </section>
 
-    <section class="section">
+    <section class="ad-strip luxe-strip">
+      <span>Sponsored drop</span>
+      <strong>Detty December capsule now live - use code ASOLUXE18</strong>
+      <a href="deals.html">Explore campaigns</a>
+    </section>
+
+    <section class="section featured-section" id="featured">
       <div class="section-head">
-        <p class="eyebrow">Highlights</p>
-        <h2>Featured Nigerian pieces</h2>
+        <div>
+          <p class="eyebrow">Bestsellers</p>
+          <h2>Featured Nigerian pieces</h2>
+        </div>
+        <a class="text-link" href="shop.html">View full shop</a>
       </div>
       <div class="product-grid" data-products="featured"></div>
+    </section>
+
+    <section class="home-shop-panel">
+      <div>
+        <p class="eyebrow">Shop by mood</p>
+        <h2>Find the right look faster.</h2>
+        <p>Use the full shop to filter workwear, casual pieces, and occasion looks. Search suggestions, price sorting, quick view, wishlist, and recently viewed pieces are powered by the same product data in <strong>script.js</strong>.</p>
+      </div>
+      <div class="mood-grid">
+        <a href="shop.html" class="mood-card"><span>Workwear</span><strong>Aso oke blazers and wrap dresses</strong></a>
+        <a href="shop.html" class="mood-card"><span>Occasion</span><strong>Owambe gowns, asoebi satin, and beaded bags</strong></a>
+        <a href="shop.html" class="mood-card"><span>Casual</span><strong>Ankara sets, adire shirts, and linen co-ords</strong></a>
+      </div>
     </section>
 
     <section class="lookbook">
@@ -85,12 +107,36 @@
       </div>
     </section>
 
+    <section class="recent-strip hidden">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Recently viewed</p>
+          <h2>Your styling trail</h2>
+        </div>
+      </div>
+      <div id="recentlyViewed" class="recent-row"></div>
+    </section>
+
+    <section class="proof-section">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Customer notes</p>
+          <h2>Loved across Lagos, Abuja, PH, and beyond.</h2>
+        </div>
+      </div>
+      <div id="testimonials" class="testimonial-grid"></div>
+    </section>
+
     <section class="editorial">
       <img src="https://images.pexels.com/photos/34726708/pexels-photo-34726708.jpeg?auto=compress&cs=tinysrgb&w=1000" alt="Black woman in elegant black dress in a studio spotlight">
       <div>
-        <p class="eyebrow">Style note</p>
-        <h2>Designed for brunch, boardrooms, owambes, and soft-life errands.</h2>
-        <p>Every layout, promo slot, and product card is built like a real ecommerce storefront: quick view, wishlist, size options, live cart count, campaign banners, and premium product storytelling.</p>
+        <p class="eyebrow">Checkout-ready</p>
+        <h2>Designed for browsing, saving, comparing, and buying.</h2>
+        <p>Every homepage surface now connects back to the store logic: product ratings, stock alerts, saved items, quick-view modals, campaign codes, delivery-aware cart totals, and premium product storytelling.</p>
+        <form id="newsletterForm" class="newsletter-form">
+          <input type="email" placeholder="Email for new drops" required>
+          <button type="submit">Join the list</button>
+        </form>
       </div>
     </section>
   </main>
